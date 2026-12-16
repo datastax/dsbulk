@@ -102,7 +102,7 @@ alternatives:
 
 > **Note:** Kerberos (GSSAPI) and proxy authentication are available only
 > when you connect to DataStax Enterprise. They are not covered in this guide.
-> See `dsbulk help driver` and [manual/settings.md](../manual/settings.md) for
+> Run `dsbulk help driver` or see [manual/settings.md](../manual/settings.md) for
 > the options.
 
 ## SSL/TLS
