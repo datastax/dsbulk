@@ -36,7 +36,7 @@ The executable jar can be executed with a command like `java -jar dsbulk-distrib
 
 ## Documentation
 
-The most up-to-date documentation is available [online][onlineDocs]. 
+The most up-to-date documentation is available in the [user guides](user-guides/).
 
 We also recommend reading the [user guides](user-guides/README.md) for common
 DSBulk operations with worked examples:
@@ -361,8 +361,7 @@ available on the command-line via the `help` subcommand.
 * Get help for all `connector.csv` options:
 
   `dsbulk help connector.csv`
-  
-[onlineDocs]:https://docs.datastax.com/en/dsbulk/doc/
+
 [HOCON]:https://github.com/lightbend/config/blob/master/HOCON.md
  
 ## License
