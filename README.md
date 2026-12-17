@@ -36,10 +36,8 @@ The executable jar can be executed with a command like `java -jar dsbulk-distrib
 
 ## Documentation
 
-The most up-to-date documentation is available in the [user guides](user-guides/).
-
-We also recommend reading the [user guides](user-guides/README.md) for common
-DSBulk operations with worked examples:
+The most up-to-date documentation is available in the [user guides](user-guides/README.md).  These guides contain
+detailed information about dsbulk features and usage, each with concrete examples.  Among the topics covered are:
 
 1. [Connecting DSBulk to your cluster](user-guides/connection.md)
 2. [Loading data with DSBulk](user-guides/loading.md)
@@ -47,6 +45,9 @@ DSBulk operations with worked examples:
 4. [Unloading data with DSBulk](user-guides/unloading.md)
 5. [Counting data with DSBulk](user-guides/counting.md)
 6. [Loading from cloud storage, Astra DB, and other systems](user-guides/cloud-and-astra.md)
+
+DataStax has also donated the previous documentation from docs.datastax.com as a reference.  This documentation can
+be found with the user guides [here](user-guides/donated-from-docs-datastax-com).
 
 Developers and contributors: please read our [Contribution Guidelines](./CONTRIBUTING.md).
 

@@ -1,6 +1,6 @@
 # DSBulk user guides
 
-These guides describe common DSBulk operations with worked examples.
+These guides describe common DSBulk operations with concrete examples.
 They replace a series of six blog posts that were published between 2019
 and 2020. The blog posts are no longer available at their original URLs.
 
