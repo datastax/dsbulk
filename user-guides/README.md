@@ -1,6 +1,6 @@
 # DSBulk user guides
 
-These guides describe common DSBulk operations with worked examples.
+These guides describe common DSBulk operations with concrete examples.
 They replace a series of six blog posts that were published between 2019
 and 2020. The blog posts are no longer available at their original URLs.
 
@@ -47,8 +47,8 @@ If you find an example that does not behave as described, open an issue.
 
 ## Further reading
 
-- [../manual/settings.md](../manual/settings.md) — complete option
+- [Settings documentation](../manual/settings.md) — complete option
   reference with every shortcut, full option name, default value, and
   description.
-- [../README.md](../README.md) — project overview, installation, and
+- [Overview](../README.md) — project overview, installation, and
   quick-start examples.

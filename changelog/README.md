@@ -2,7 +2,9 @@
 
 ## 1.11.3
 
-- [improvement] [#534](https://github.com/datastax/dsbulk/issues/534): Added self-hosted user guides user-guides/
+- [improvement] [#537](https://github.com/datastax/dsbulk/pull/537): Dependency updates, Dec 2026 edition
+- [improvement] [#534](https://github.com/datastax/dsbulk/issues/534): Broken links to blog posts in README
+- [improvement] [#536](https://github.com/datastax/dsbulk/pull/536): Donate docs from docs.datastax.com
 
 ## 1.11.2
 
