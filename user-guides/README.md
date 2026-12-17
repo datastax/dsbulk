@@ -47,8 +47,8 @@ If you find an example that does not behave as described, open an issue.
 
 ## Further reading
 
-- [../manual/settings.md](../manual/settings.md) — complete option
+- [Settings documentation](../manual/settings.md) — complete option
   reference with every shortcut, full option name, default value, and
   description.
-- [../README.md](../README.md) — project overview, installation, and
+- [Overview](../README.md) — project overview, installation, and
   quick-start examples.
